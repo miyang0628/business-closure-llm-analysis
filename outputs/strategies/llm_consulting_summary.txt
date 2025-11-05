@@ -1,0 +1,22 @@
+LLM-Based Consulting Strategy Generation Summary
+================================================================================
+
+Generated: 2025-11-06 00:59:41
+LLM Model: gpt-4o-mini
+Temperature: 0.2
+Max Tokens: 1500
+
+
+Case 1: Case 1: Children's Grand Park Station
+--------------------------------------------------------------------------------
+Location: 어린이대공원역
+Business: 일반음식점
+Features Changed: 2
+Strategy Length: 4132 characters
+
+Case 2: Case 2: Itaewon Special Tourist Zone
+--------------------------------------------------------------------------------
+Location: 이태원(이태원역)
+Business: 일반음식점
+Features Changed: 10
+Strategy Length: 4432 characters

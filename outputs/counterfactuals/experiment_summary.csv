@@ -1,0 +1,5 @@
+experiment_id,total_CFs,max_attempts,total_attempts,successful_first_try,total_success,total_failure,success_rate
+1,2,1,4179,4179,4179,0,100.0
+2,4,1,4179,4179,4179,0,100.0
+3,6,1,4179,4179,4179,0,100.0
+4,8,1,4179,4179,4179,0,100.0

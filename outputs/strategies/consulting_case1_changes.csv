@@ -1,0 +1,3 @@
+﻿점포ID,개방서비스명,상권_코드_명,폐업여부,상태변화,Feature,Original Value,Counterfactual Value,Absolute Change
+ID_1197,일반음식점,어린이대공원역,0,폐업 → 영업,Age_40_Sales_Amount,76207824.0,1078229904.7,1002022080.7
+ID_1197,일반음식점,어린이대공원역,0,폐업 → 영업,Age_40_Sales_Amount,76207824.0,2124021076.6,2047813252.6
